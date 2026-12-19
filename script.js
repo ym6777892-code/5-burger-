@@ -36,11 +36,11 @@ const burgers = (enS, arS, i, preAr, preEn, withDesc) =>
 
 const CATS = [
   { id: 'appetizers', ar: 'مقبلات', en: 'Appetizers', v: 'plain', items: [
-    it('Mozzarella Sticks - 3 pcs', 'موزاريلا ستيكس - 3 قطع', 75, 'صوابع جبنة مقرمشة، صوص رانش.', 'Crispy cheese sticks, ranch sauce.'),
-    it('Onion Rings - 4 pcs', 'أونيون رينجز - 4 قطع', 75, 'حلقات بصل مقرمشة، صوص رانش.', 'Crispy onion rings, ranch sauce.'),
-    it('Farm Classic - Small', 'فارم كلاسيك - صغير', 45),
-    it('Cheese Fries', 'تشيز فرايز', 85, 'بطاطس، صوص جبنة.', 'Fries, cheese sauce.'),
-    it('Five Bacon Fries', 'فايف بيكون فرايز', 125, 'بطاطس، بيكون مقرمش، صوص جبنة.', 'Fries, crispy bacon, cheese sauce.')
+    it('Mozzarella Sticks - 3 pcs', 'موزاريلا ستيكس - 3 قطع', 90, 'صوابع جبنة مقرمشة، صوص رانش.', 'Crispy cheese sticks, ranch sauce.'),
+    it('Onion Rings - 4 pcs', 'أونيون رينجز - 4 قطع', 90, 'حلقات بصل مقرمشة، صوص رانش.', 'Crispy onion rings, ranch sauce.'),
+    it('Farm Classic - Small', 'فارم كلاسيك - صغير', 55),
+    it('Cheese Fries', 'تشيز فرايز', 100, 'بطاطس، صوص جبنة.', 'Fries, cheese sauce.'),
+    it('Five Bacon Fries', 'فايف بيكون فرايز', 145, 'بطاطس، بيكون مقرمش، صوص جبنة.', 'Fries, crispy bacon, cheese sauce.')
   ]},
   { id: 'single', ar: 'برجر سنجل', en: 'Single Burger', v: 'single',
     items: burgers('Single', 'سنجل', 0, 'لحمة، ', 'Beef patty, ', true) },
