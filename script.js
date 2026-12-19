@@ -23,12 +23,12 @@ const it = (en, ar, p, da = '', de = '') => ({ en, ar, p, d: { ar: da, en: de } 
 
 // [en, ar, ingredients ar, ingredients en, [single, double, single combo, double combo]]
 const BURGERS = [
-  ['Five Classic',  'فايف كلاسيك', 'طماطم فريش، بصل فريش', 'fresh tomatoes, fresh onions', [145, 190, 195, 240]],
-  ['Mushroom Melt', 'ماشروم ميلت', 'مشروم، صوص جبنة',            'mushrooms, cheese sauce',                [190, 240, 240, 290]],
-  ['Texas Melt',    'تكساس ميلت',  'صوص تكساس، بصل مكرمل',       'Texas sauce, caramelized onions',        [185, 235, 235, 285]],
-  ['Sweet Crunch',  'سويت كرانش',  'بيف بيكون، سويت تشيلي',      'beef bacon, sweet chili',                [205, 255, 255, 305]],
-  ['Ranch Bacon',   'رانش بيكون',  'بيف بيكون، صوص رانش',        'beef bacon, ranch sauce',                [195, 245, 245, 295]],
-  ['Bavo Bomb',     'بافو بومب',   'صوص بافلو، صوابع جبنة',      'buffalo sauce, cheese sticks',           [230, 280, 280, 330]]
+  ['Five Classic',  'فايف كلاسيك', 'طماطم فريش، بصل فريش', 'fresh tomatoes, fresh onions', [170, 250, 245, 310]],
+  ['Mushroom Melt', 'ماشروم ميلت', 'مشروم، صوص جبنة',            'mushrooms, cheese sauce',                [220, 285, 275, 350]],
+  ['Texas Melt',    'تكساس ميلت',  'صوص تكساس، بصل مكرمل',       'Texas sauce, caramelized onions',        [215, 285, 270, 345]],
+  ['Sweet Crunch',  'سويت كرانش',  'بيف بيكون، سويت تشيلي',      'beef bacon, sweet chili',                [235, 335, 310, 400]],
+  ['Ranch Bacon',   'رانش بيكون',  'بيف بيكون، صوص رانش',        'beef bacon, ranch sauce',                [240, 325, 310, 385]],
+  ['Bavo Bomb',     'بافو بومب',   'صوص بافلو، صوابع جبنة',      'buffalo sauce, cheese sticks',           [280, 365, 350, 430]]
 ];
 const burgers = (enS, arS, i, preAr, preEn, withDesc) =>
   BURGERS.map(([en, ar, ta, te, p]) =>
