@@ -51,17 +51,17 @@ const CATS = [
   { id: 'double-combo', ar: 'دبل كومبو', en: 'Double Combo', v: 'double-combo',
     items: burgers('Double Combo', 'دبل كومبو', 3, '', '', false) },
   { id: 'drinks', ar: 'المشروبات', en: 'Drinks', v: 'plain', items: [
-    it('Pepsi', 'بيبسي', 30), it('Water', 'مياه', 20)
+    it('Pepsi', 'بيبسي', 35), it('Water', 'مياه', 25)
   ]},
   { id: 'salads', ar: 'السلطات', en: 'Salads', v: 'plain', items: [
-    it('Caesar Salad', 'سلطة سيزر', 90),
-    it('Chicken Caesar Salad', 'سلطة تشيكن سيزر', 130),
-    it('Chef Salad', 'سلطة شيف', 110)
+    it('Caesar Salad', 'سلطة سيزر', 105),
+    it('Chicken Caesar Salad', 'سلطة تشيكن سيزر', 150),
+    it('Chef Salad', 'سلطة شيف', 130)
   ]},
   { id: 'sides', ar: 'الأصناف الجانبية', en: 'Sides', v: 'plain', items: [
-    it('Sauces', 'صوصات', 40), it('Jalapeño', 'هالابينو', 40), it('Pickles', 'خيار مخلل', 40),
-    it('Hot Dog', 'هوت دوج', 60), it('Beef Bacon', 'بيف بيكون', 60), it('Smoked Beef', 'سموك بيف', 60),
-    it('Pepperoni', 'بيبروني', 60), it('Salami', 'سلامي', 60), it('Turkey', 'تركي', 60), it('Egg', 'بيض', 25),
+    it('Sauces', 'صوصات', 50), it('Jalapeño', 'هالابينو', 50), it('Pickles', 'خيار مخلل', 50),
+    it('Hot Dog', 'هوت دوج', 70), it('Beef Bacon', 'بيف بيكون', 70), it('Smoked Beef', 'سموك بيف', 70),
+    it('Pepperoni', 'بيبروني', 70), it('Salami', 'سلامي', 70), it('Turkey', 'تركي', 70), it('Egg', 'بيض', 30),
     it('Mozzarella Cheese', 'جبن مونزاريلا', 55)
   ]}
 ];
